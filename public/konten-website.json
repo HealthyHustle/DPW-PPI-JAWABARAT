@@ -1,0 +1,555 @@
+{
+  "organization": {
+    "name": "PEMUDA PARLEMEN INDONESIA",
+    "region": "DEWAN PENGURUS WILAYAH JAWA BARAT",
+    "shortRegion": "DPW Jawa Barat",
+    "heroDescription": "Wadah partisipasi, pengembangan kapasitas, dan kolaborasi generasi muda dalam memahami serta mengawal dinamika demokrasi dan parlemen Indonesia di Jawa Barat.",
+    "dppTitle": "Dewan Pengurus Pusat Pemuda Parlemen Indonesia",
+    "dppSummary": "Sebagai bagian dari Dewan Pengurus Pusat Pemuda Parlemen Indonesia, DPW Jawa Barat berkomitmen mengawal aspirasi pemuda, literasi parlemen, dan kolaborasi daerah.",
+    "dppShortTagline": "Bersama Pemuda, Mengawal Aspirasi Bangsa",
+    "certificatePdf": {
+      "label": "SURAT KETERANGAN AKTIF",
+      "sublabel": "DEWAN PENGURUS WILAYAH JAWA BARAT",
+      "url": "/assets/documents/surat-keterangan-aktif-dpw-jabar.pdf",
+      "fileName": "Surat-Keterangan-Aktif-DPW-PPI-Jawa-Barat.pdf",
+      "isPlaceholder": false
+    },
+    "video": {
+      "title": "Perjalanan dan Semangat Pemuda Parlemen Indonesia",
+      "subtitle": "Video profil resmi Pemuda Parlemen Indonesia — DPW Jawa Barat",
+      "poster": "/assets/konferensi/2.jpg",
+      "localVideoSrc": "/assets/videos/video-profil.mp4",
+      "youtubeEmbedUrl": "",
+      "isPlaceholder": false
+    },
+    "contact": {
+      "email": "dpwppijawabarat@gmail.com",
+      "contactPersonName": "Contact Person DPW PPI Jawa Barat",
+      "contactPersonPhone": "+62 859-4428-4317",
+      "whatsappUrl": "https://wa.me/6285944284317?text=Halo%20DPW%20PPI%20Jawa%20Barat%2C%20kami%20ingin%20berkolaborasi%20dan%20bersinergi.",
+      "isPlaceholder": false
+    },
+    "synergy": {
+      "targetEmail": "dpwppijawabarat@gmail.com",
+      "spreadsheetId": "1fuvf5vhbRNtPb-pJP1GpHL9eKtyby9nXnr75JqRnZE0",
+      "spreadsheetUrl": "https://docs.google.com/spreadsheets/d/1fuvf5vhbRNtPb-pJP1GpHL9eKtyby9nXnr75JqRnZE0/edit?usp=sharing",
+      "webhookUrl": "",
+      "fields": [
+        "Edukasi & Literasi Parlemen",
+        "Diskusi & Kajian Isu Publik",
+        "Kolaborasi Event & Forum Pemuda",
+        "Kemitraan Media & Publikasi",
+        "Kunjungan & Audiensi Kelembagaan",
+        "Kolaborasi Lainnya"
+      ]
+    },
+    "socials": [
+      {
+        "platform": "instagram",
+        "label": "Instagram",
+        "handle": "@ppijawabarat",
+        "url": "#kontak",
+        "isPlaceholder": false
+      },
+      {
+        "platform": "youtube",
+        "label": "YouTube",
+        "handle": "Pemuda Parlemen Indonesia",
+        "url": "#kontak",
+        "isPlaceholder": false
+      },
+      {
+        "platform": "tiktok",
+        "label": "TikTok",
+        "handle": "@ppijawabarat",
+        "url": "#kontak",
+        "isPlaceholder": false
+      },
+      {
+        "platform": "x",
+        "label": "X / Twitter",
+        "handle": "@ppijawabarat",
+        "url": "#kontak",
+        "isPlaceholder": false
+      }
+    ]
+  },
+  "structure": [
+    {
+      "id": "pembina-sultan",
+      "category": "Dewan Pembina",
+      "name": "Sultan Bachtiar Najamudin",
+      "position": "Ketua DPD RI",
+      "organization": "Dewan Pembina Pemuda Parlemen Indonesia",
+      "photo": "/assets/pembina/sultan-bachtiar-najamudin.jpg",
+      "detailDescription": "Memberikan arahan strategis, penguatan visi kebangsaan, dan dukungan kelembagaan bagi keterlibatan generasi muda dalam ruang demokrasi dan parlemen.",
+      "mandatePoints": [
+        "Arahan strategis dan pembinaan nasional organisasi",
+        "Penguatan jembatan aspirasi pemuda daerah dan DPD RI",
+        "Pengembangan ekosistem demokrasi dan partisipasi pemuda"
+      ]
+    },
+    {
+      "id": "pembina-tamsil",
+      "category": "Dewan Pembina",
+      "name": "Tamsil Linrung",
+      "position": "Wakil Ketua DPD RI",
+      "organization": "Dewan Pembina Pemuda Parlemen Indonesia",
+      "photo": "/assets/pembina/tamsil-linrung.jpg",
+      "detailDescription": "Mendukung ruang dialog konstruktif antara pimpinan lembaga perwakilan daerah dan generasi muda agar literasi kebijakan publik terus bertumbuh.",
+      "mandatePoints": [
+        "Pembinaan kapasitas kepemimpinan dan wawasan konstitusi",
+        "Dukungan forum dialog kepemudaan lintas wilayah",
+        "Pengawalan aspirasi strategis generasi muda daerah"
+      ]
+    },
+    {
+      "id": "pembina-lia",
+      "category": "Dewan Pembina",
+      "name": "Dr. Lia Istifhama",
+      "position": "Anggota DPD RI",
+      "organization": "Dewan Pembina Pemuda Parlemen Indonesia",
+      "photo": "/assets/pembina/lia-istifhama.jpg",
+      "detailDescription": "Mendorong partisipasi intelektual, peran aktif pemuda, dan kolaborasi sosial-politik yang inklusif dari daerah hingga tingkat nasional.",
+      "mandatePoints": [
+        "Pendampingan gagasan kepemudaan dan aspirasi sosial",
+        "Penguatan partisipasi generasi muda pada isu publik",
+        "Kolaborasi pemberdayaan generasi muda berbasis daerah"
+      ]
+    },
+    {
+      "id": "pembina-khaeria",
+      "category": "Dewan Pembina",
+      "name": "Khaeria Ulfarani Rahman",
+      "position": "Founder PPI",
+      "organization": "Pendiri & Dewan Pembina Pemuda Parlemen Indonesia",
+      "photo": "/assets/pembina/khaeria-ulfarani-rahman.jpg",
+      "detailDescription": "Penggagas dan pendiri Pemuda Parlemen Indonesia yang meletakkan landasan kaderisasi, edukasi parlemen, serta kolaborasi generasi muda nasional.",
+      "mandatePoints": [
+        "Penjaga nilai dasar dan misi pendirian organisasi",
+        "Pembinaan arah gerak kaderisasi nasional dan wilayah",
+        "Pengembangan jejaring kolaborasi pemuda parlemen Indonesia"
+      ]
+    },
+    {
+      "id": "dpp-saripudin",
+      "category": "Dewan Pengurus Pusat",
+      "name": "Ir. Saripudin, S.T.",
+      "position": "Direktur Eksekutif",
+      "organization": "DPP Pemuda Parlemen Indonesia",
+      "photo": "/assets/dpp/saripudin.jpg",
+      "detailDescription": "Memimpin arah eksekutif, konsolidasi nasional antarwilayah, serta pengawalan implementasi program strategis Pemuda Parlemen Indonesia.",
+      "mandatePoints": [
+        "Koordinasi kepemimpinan eksekutif tingkat pusat",
+        "Sinkronisasi mandat DPW di seluruh Indonesia",
+        "Pengawalan program strategis dan kemitraan nasional"
+      ]
+    },
+    {
+      "id": "dpp-esteria",
+      "category": "Dewan Pengurus Pusat",
+      "name": "Esteria Tamba, S.Sos.",
+      "position": "Sekretaris Jenderal",
+      "organization": "DPP Pemuda Parlemen Indonesia",
+      "photo": "/assets/dpp/esteria-tamba.jpg",
+      "detailDescription": "Mengelola tata kelola kesekretariatan pusat, dokumentasi organisasi, serta koordinasi administratif antara DPP dan DPW.",
+      "mandatePoints": [
+        "Administrasi nasional dan legitimasi surat organisasi",
+        "Koordinasi lintas sekretariat DPW provinsi",
+        "Penyelarasan tata kelola kelembagaan DPP dan wilayah"
+      ]
+    },
+    {
+      "id": "dpp-mehdi",
+      "category": "Dewan Pengurus Pusat",
+      "name": "Mehdi Fiqiah Siregar, S.H., C.L.A.",
+      "position": "Sekretaris Jenderal",
+      "organization": "DPP Pemuda Parlemen Indonesia",
+      "photo": "/assets/dpp/mehdi-fiqiah-siregar.jpg",
+      "detailDescription": "Mengawal koordinasi kelembagaan, tata kelola kesekretariatan jenderal, dan dukungan aspek hukum organisasi di tingkat pusat.",
+      "mandatePoints": [
+        "Tata kelola kesekretariatan jenderal dan aspek hukum organisasi",
+        "Penguatan sinergi kepengurusan DPP dan DPW wilayah",
+        "Pengawalan regulasi internal dan kerja sama antarlembaga"
+      ]
+    },
+    {
+      "id": "dpp-nurul",
+      "category": "Dewan Pengurus Pusat",
+      "name": "Nurul Fadhilah Susantri",
+      "position": "Bendahara Eksekutif",
+      "organization": "DPP Pemuda Parlemen Indonesia",
+      "photo": "/assets/dpp/nurul-fadhilah-susantri.jpg",
+      "detailDescription": "Bertanggung jawab atas perencanaan tata kelola keuangan, akuntabilitas sumber daya, dan dukungan operasional program organisasi.",
+      "mandatePoints": [
+        "Pengelolaan keuangan dan pelaporan eksekutif DPP",
+        "Dukungan keberlanjutan operasional agenda nasional",
+        "Transparansi dan akuntabilitas sumber daya organisasi"
+      ]
+    },
+    {
+      "id": "dpp-nida",
+      "category": "Dewan Pengurus Pusat",
+      "name": "Nida Ghaida Fauziyyah",
+      "position": "Komunikasi Antar Lembaga dan Media Informasi Digital",
+      "organization": "DPP Pemuda Parlemen Indonesia",
+      "photo": "/assets/dpp/nida-ghaida-fauziyyah.jpg",
+      "detailDescription": "Mengelola strategi komunikasi antarlembaga, publikasi informasi digital, dan penguatan citra organisasi di ruang publik.",
+      "mandatePoints": [
+        "Hubungan komunikasi antarlembaga nasional dan mitra",
+        "Pengelolaan media informasi digital Pemuda Parlemen Indonesia",
+        "Publikasi agenda strategis dan dokumentasi nasional"
+      ]
+    }
+  ],
+  "members": [
+    {
+      "id": "dpw-candra",
+      "name": "Candra Kurniawan",
+      "shortPosition": "Ketua Umum DPW PPI Jawa Barat",
+      "jabatan": "Ketua Umum Dewan Pengurus Wilayah PPI Jawa Barat",
+      "asalKota": "Tasikmalaya",
+      "statusJabatan": "Pengurus Aktif",
+      "statusOrganisasi": "SUDAH KONFERENSI",
+      "photo": "/assets/dpw/candra-kurniawan.jpg"
+    },
+    {
+      "id": "dpw-alisa",
+      "name": "Alisa Nurillah Auliyasin",
+      "shortPosition": "Bendahara Umum",
+      "jabatan": "Bendahara Umum",
+      "asalKota": "Subang",
+      "statusJabatan": "Pengurus Aktif",
+      "statusOrganisasi": "SUDAH KONFERENSI",
+      "photo": "/assets/dpw/alisa-nurillah-auliyasin.jpg"
+    },
+    {
+      "id": "dpw-faisal",
+      "name": "Faisal Rizky Ramadandi",
+      "shortPosition": "Direktorat Jenderal Komunikasi Antar Lembaga dan Media Informasi Digital",
+      "jabatan": "Direktorat Jenderal Komunikasi Antar Lembaga dan Media Informasi Digital",
+      "asalKota": "Bandung",
+      "statusJabatan": "Pengurus Aktif",
+      "statusOrganisasi": "SUDAH KONFERENSI",
+      "photo": "/assets/dpw/faisal-rizky-ramadandi.jpg"
+    },
+    {
+      "id": "dpw-firdaus",
+      "name": "Muhammad Firdaus Daffarachman",
+      "shortPosition": "Direktorat Jenderal Minat Kepemudaan, Pendidikan, dan Beasiswa",
+      "jabatan": "Direktorat Jenderal Minat Kepemudaan, Pendidikan, dan Beasiswa",
+      "asalKota": "Garut",
+      "statusJabatan": "Pengurus Aktif",
+      "statusOrganisasi": "SUDAH KONFERENSI",
+      "photo": "/assets/dpw/muhammad-firdaus-daffarachman.jpg"
+    },
+    {
+      "id": "dpw-rahmat",
+      "name": "Muhammad Rahmat",
+      "shortPosition": "Sekretaris Umum",
+      "jabatan": "Sekretaris Umum",
+      "asalKota": "Indramayu",
+      "statusJabatan": "Pengurus Aktif",
+      "statusOrganisasi": "SUDAH KONFERENSI",
+      "photo": "/assets/dpw/muhammad-rahmat.jpg"
+    }
+  ],
+  "documentation": [
+    {
+      "id": "kegiatan-konferensi",
+      "title": "Konferensi Pemuda Parlemen Indonesia 2026",
+      "date": "November 2026",
+      "location": "Gedung DPD/DPR/MPR RI, Senayan",
+      "summary": "Delegasi DPW Jawa Barat berpartisipasi aktif dalam sidang komisi, penyampaian gagasan, dan dialog kebijakan kepemudaan tingkat nasional.",
+      "description": "Rangkaian dokumentasi keikutsertaan delegasi DPW Jawa Barat dalam Konferensi Pemuda Parlemen Indonesia 2026 di Kompleks Parlemen Senayan, Jakarta.",
+      "cover": "/assets/konferensi/2.jpg",
+      "objectPosition": "center 30%",
+      "gallery": [
+        "/assets/konferensi/2.jpg",
+        "/assets/konferensi/4.jpg",
+        "/assets/konferensi/1.jpg",
+        "/assets/konferensi/3.jpg"
+      ],
+      "isPlaceholder": false
+    },
+    {
+      "id": "kegiatan-mk",
+      "title": "Diskusi Mahkamah Konstitusi Republik Indonesia",
+      "date": "2026",
+      "location": "Mahkamah Konstitusi RI, Jakarta",
+      "summary": "Forum diskusi konstitusi dan dialog interaktif bersama Mahkamah Konstitusi RI untuk memperdalam pemahaman hukum tata negara bagi generasi muda.",
+      "description": "Dokumentasi kegiatan diskusi konstitusi dan sesi dialog bersama narasumber di Mahkamah Konstitusi Republik Indonesia mengenai pengawalan nilai-nilai konstitusi oleh pemuda.",
+      "cover": "/assets/mk/mk-1.jpg",
+      "objectPosition": "center 25%",
+      "gallery": [
+        "/assets/mk/mk-1.jpg",
+        "/assets/mk/mk-2.jpg",
+        "/assets/mk/mk-3.jpg"
+      ],
+      "isPlaceholder": false
+    },
+    {
+      "id": "kegiatan-dprd-jabar",
+      "title": "Audiensi DPRD Provinsi Jawa Barat",
+      "date": "Oktober 2026",
+      "location": "Gedung DPRD Provinsi Jawa Barat, Bandung",
+      "summary": "Kunjungan dan audiensi resmi DPW PPI Jawa Barat bersama pimpinan serta jajaran DPRD Provinsi Jawa Barat dalam menjembatani aspirasi pemuda daerah.",
+      "description": "Dokumentasi pertemuan audiensi dan dialog strategis antara delegasi DPW Pemuda Parlemen Indonesia Jawa Barat dengan DPRD Provinsi Jawa Barat di Kota Bandung.",
+      "cover": "/assets/dprd-jabar/dprd-1.jpg",
+      "objectPosition": "center 25%",
+      "gallery": [
+        "/assets/dprd-jabar/dprd-1.jpg",
+        "/assets/dprd-jabar/dprd-2.jpg",
+        "/assets/dprd-jabar/dprd-3.jpg",
+        "/assets/dprd-jabar/dprd-4.jpg",
+        "/assets/dprd-jabar/dprd-5.jpg"
+      ],
+      "isPlaceholder": false
+    }
+  ],
+  "news": [
+    {
+      "id": "berita-01",
+      "title": "Revitalisasi Tambak Pantura Jawa Barat, Muhammad Rahmat Minta Hak Petambak Indramayu Dilindungi",
+      "date": "18 November 2026",
+      "source": "Suaratime",
+      "summary": "Muhammad Rahmat meminta pemerintah menjamin hak petambak dan nelayan dalam program revitalisasi tambak Pantura Jawa Barat seluas 20.413 hektare.",
+      "content": "Muhammad Rahmat meminta pemerintah menjamin hak petambak dan nelayan dalam program revitalisasi tambak Pantura Jawa Barat seluas 20.413 hektare.",
+      "thumbnail": "/assets/news/suaratime.jpg",
+      "articleUrl": "https://www.suaratime.com/2026/11/revitalisasi-tambak-pantura-jawa-barat-muhammad-rahmat-hak-petambak-indramayu.html",
+      "isPlaceholder": false
+    },
+    {
+      "id": "berita-02",
+      "title": "Muhammad Rahmat Soroti Ancaman Industrialisasi Rebana terhadap Lahan Pertanian di Indramayu",
+      "date": "18 November 2026",
+      "source": "Serikat Post",
+      "summary": "Muhammad Rahmat, delegasi Pemuda Parlemen Indonesia dari Kabupaten Indramayu, menyoroti ancaman industrialisasi kawasan Rebana terhadap lahan pertanian.",
+      "content": "Muhammad Rahmat, delegasi Pemuda Parlemen Indonesia dari Kabupaten Indramayu, menyoroti ancaman industrialisasi kawasan Rebana terhadap lahan pertanian.",
+      "thumbnail": "/assets/news/serikatpost.jpg",
+      "articleUrl": "https://www.serikatpost.com/2026/11/muhammad-rahmat-soroti-ancaman.html",
+      "isPlaceholder": false
+    },
+    {
+      "id": "berita-03",
+      "title": "Mempersiapkan Menuju Indonesia Emas 2045, Enam Delegasi Jawa Barat Membawa Suara Masyarakat dan Misi Perubahan ke Parlemen",
+      "date": "17 November 2026",
+      "source": "Poros Merdeka",
+      "summary": "Enam pemuda dari Provinsi Jawa Barat terpilih menjadi delegasi dalam Konferensi Pemuda Parlemen Indonesia 2026 untuk membawa suara masyarakat ke parlemen.",
+      "content": "Enam pemuda dari Provinsi Jawa Barat terpilih menjadi delegasi dalam Konferensi Pemuda Parlemen Indonesia 2026 untuk membawa suara masyarakat ke parlemen.",
+      "thumbnail": "/assets/news/porosmerdeka.jpg",
+      "articleUrl": "https://www.porosmerdeka.com/2026/11/judul-mempersiapkan-menuju-indonesia.html",
+      "isPlaceholder": false
+    },
+    {
+      "id": "berita-04",
+      "title": "Enam Pemuda Jawa Barat Terpilih Jadi Delegasi Konferensi Pemuda Parlemen Indonesia 2026, Usung Isu Ekonomi Kreatif",
+      "date": "17 November 2026",
+      "source": "Lens IDN",
+      "summary": "Enam pemuda Jawa Barat terpilih menjadi delegasi Konferensi Pemuda Parlemen Indonesia 2026 dan membawa aspirasi daerah terkait ekonomi kreatif.",
+      "content": "Enam pemuda Jawa Barat terpilih menjadi delegasi Konferensi Pemuda Parlemen Indonesia 2026 dan membawa aspirasi daerah terkait ekonomi kreatif.",
+      "thumbnail": "/assets/news/lensidn.jpg",
+      "articleUrl": "https://lensidn.com/enam-pemuda-jawa-barat-terpilih-jadi-delegasi-konferensi-pemuda-parlemen-indonesia-2026-usung-isu-ekonomi-kreatif/",
+      "isPlaceholder": false
+    }
+  ],
+  "roadmapMilestones": [
+    {
+      "id": "roadmap-1",
+      "period": "Tahap 01 · 2025",
+      "programName": "Penguatan Struktur & Konsolidasi Organisasi",
+      "description": "Penataan kepengurusan wilayah, koordinasi internal antarbidang, dan penguatan fondasi tata kelola DPW Jawa Barat.",
+      "target": "Seluruh jajaran pengurus DPW PPI Jawa Barat",
+      "status": "Program Prioritas",
+      "output": "Pedoman kerja internal dan kalender agenda wilayah",
+      "expectedImpact": "Struktur wilayah yang solid, tertib, dan siap menjalankan program kolaboratif.",
+      "isPlaceholder": false
+    },
+    {
+      "id": "roadmap-2",
+      "period": "Tahap 02 · 2026",
+      "programName": "Peningkatan Kapasitas & Forum Aspirasi Pemuda",
+      "description": "Penyelenggaraan kelas literasi parlemen, diskusi isu publik, serta forum penjaringan aspirasi pemuda lintas daerah.",
+      "target": "Kader DPW, mahasiswa, dan komunitas pemuda Jawa Barat",
+      "status": "Program Strategis",
+      "output": "Rangkaian diskusi publik dan catatan aspirasi pemuda Jawa Barat",
+      "expectedImpact": "Meningkatnya literasi demokrasi dan kecakapan analisis kebijakan generasi muda.",
+      "isPlaceholder": false
+    },
+    {
+      "id": "roadmap-3",
+      "period": "Tahap 03 · 2027",
+      "programName": "Kolaborasi Strategis & Summit Pemuda Parlemen",
+      "description": "Sinergi bersama lembaga legislatif, instansi pemerintah, perguruan tinggi, dan forum kolaborasi tingkat regional/nasional.",
+      "target": "Pemuda se-Jawa Barat dan mitra kelembagaan strategis",
+      "status": "Visi Jangka Panjang",
+      "output": "Kemitraan lintas sektor dan forum puncak aspirasi pemuda",
+      "expectedImpact": "Partisipasi pemuda yang berkelanjutan dalam mengawal kebijakan publik.",
+      "isPlaceholder": false
+    }
+  ],
+  "shortTermPrograms": [
+    {
+      "id": "short-1",
+      "category": "short",
+      "icon": "users",
+      "name": "Konsolidasi Internal & Tata Kelola",
+      "description": "Rapat kerja awal dan penyelarasan visi antarbidang kepengurusan DPW Jawa Barat.",
+      "period": "Jangka Pendek",
+      "targetOutput": "Struktur aktif dan kalender program kerja",
+      "status": "Program Prioritas",
+      "objectives": "Menyatukan alur komunikasi dan pembagian peran seluruh bidang kepengurusan DPW PPI Jawa Barat.",
+      "isPlaceholder": false
+    },
+    {
+      "id": "short-2",
+      "category": "short",
+      "icon": "book",
+      "name": "Kelas Literasi Parlemen & Kebijakan",
+      "description": "Pelatihan dasar mengenai fungsi legislasi, penganggaran, pengawasan, serta tata cara persidangan.",
+      "period": "Jangka Pendek",
+      "targetOutput": "Modul pembelajaran dan peningkatan kapasitas kader",
+      "status": "Program Prioritas",
+      "objectives": "Membekali anggota dengan pemahaman praktis mengenai mekanisme kerja parlemen di Indonesia.",
+      "isPlaceholder": false
+    },
+    {
+      "id": "short-3",
+      "category": "short",
+      "icon": "megaphone",
+      "name": "Kajian Isu Publik & Publikasi Digital",
+      "description": "Diskusi tematik berkala serta penguatan kanal informasi dan edukasi digital organisasi.",
+      "period": "Jangka Pendek",
+      "targetOutput": "Ringkasan kajian dan publikasi kanal resmi",
+      "status": "Program Prioritas",
+      "objectives": "Menghadirkan ruang dialog kritis yang berbasis data bagi generasi muda Jawa Barat.",
+      "isPlaceholder": false
+    }
+  ],
+  "longTermPrograms": [
+    {
+      "id": "long-1",
+      "category": "long",
+      "icon": "landmark",
+      "name": "Jawa Barat Youth Parliamentary Forum",
+      "description": "Forum pertemuan tahunan pemuda lintas kabupaten/kota untuk merumuskan rekomendasi kebijakan daerah.",
+      "period": "Jangka Panjang",
+      "targetOutput": "Dokumen aspirasi pemuda Jawa Barat",
+      "status": "Program Jangka Panjang",
+      "objectives": "Menjadi wadah utama dialog aspirasi pemuda Jawa Barat bersama pemangku kepentingan terkait.",
+      "isPlaceholder": false
+    },
+    {
+      "id": "long-2",
+      "category": "long",
+      "icon": "handshake",
+      "name": "Ekosistem Kemitraan Lembaga & Kampus",
+      "description": "Kolaborasi jangka panjang bersama lembaga legislatif, instansi daerah, dan perguruan tinggi.",
+      "period": "Jangka Panjang",
+      "targetOutput": "Jejaring kemitraan aktif lintas sektor",
+      "status": "Program Jangka Panjang",
+      "objectives": "Memperluas jangkauan program edukasi demokrasi dan keterlibatan pemuda di seluruh Jawa Barat.",
+      "isPlaceholder": false
+    },
+    {
+      "id": "long-3",
+      "category": "long",
+      "icon": "compass",
+      "name": "Pusat Kajian & Aspirasi Pemuda",
+      "description": "Pengembangan pusat riset ringan dan arsip gagasan pemuda terkait pembangunan daerah berkelanjutan.",
+      "period": "Jangka Panjang",
+      "targetOutput": "Repositori kajian kebijakan pemuda",
+      "status": "Program Jangka Panjang",
+      "objectives": "Membangun kontribusi intelektual pemuda yang terukur dan relevan bagi perumusan kebijakan publik.",
+      "isPlaceholder": false
+    }
+  ],
+  "delegation": [
+    {
+      "id": "del-01",
+      "title": "Diskusi Komisi Delegasi Jawa Barat",
+      "caption": "Delegasi Jawa Barat berdialog dalam rapat komisi Konferensi Pemuda Parlemen Indonesia 2026 di Kompleks Parlemen Senayan.",
+      "location": "Gedung DPD/DPR/MPR RI, Senayan",
+      "photo": "/assets/konferensi/2.jpg",
+      "objectPosition": "center 30%",
+      "isPlaceholder": false
+    },
+    {
+      "id": "del-02",
+      "title": "Penyampaian Gagasan di Ruang Sidang",
+      "caption": "Perwakilan Jawa Barat menyampaikan pokok pikiran daerah dalam sesi persidangan Konferensi Pemuda Parlemen Indonesia.",
+      "location": "Gedung DPD/DPR/MPR RI, Senayan",
+      "photo": "/assets/konferensi/4.jpg",
+      "objectPosition": "center 35%",
+      "isPlaceholder": false
+    },
+    {
+      "id": "del-03",
+      "title": "Kehadiran Delegasi Jawa Barat di Meja Sidang",
+      "caption": "Delegasi DPW Jawa Barat mengawal aspirasi masyarakat daerah pada forum Konferensi Pemuda Parlemen Indonesia 2026.",
+      "location": "Gedung DPD/DPR/MPR RI, Senayan",
+      "photo": "/assets/konferensi/1.jpg",
+      "objectPosition": "center 52%",
+      "isPlaceholder": false
+    },
+    {
+      "id": "del-04",
+      "title": "Sesi Intervensi & Tanya Jawab Delegasi",
+      "caption": "Momen intervensi gagasan delegasi Jawa Barat saat membahas isu strategis pemuda di ruang rapat parlemen.",
+      "location": "Gedung DPD/DPR/MPR RI, Senayan",
+      "photo": "/assets/konferensi/3.jpg",
+      "objectPosition": "center 42%",
+      "isPlaceholder": false
+    }
+  ],
+  "partners": [
+    {
+      "id": "partner-01",
+      "name": "Terbuka untuk Kemitraan",
+      "category": "Instansi Pemerintah",
+      "logoUrl": "",
+      "websiteUrl": "",
+      "isPlaceholder": false
+    },
+    {
+      "id": "partner-02",
+      "name": "Terbuka untuk Kemitraan",
+      "category": "Perguruan Tinggi",
+      "logoUrl": "",
+      "websiteUrl": "",
+      "isPlaceholder": false
+    },
+    {
+      "id": "partner-03",
+      "name": "Terbuka untuk Kemitraan",
+      "category": "Organisasi Pemuda",
+      "logoUrl": "",
+      "websiteUrl": "",
+      "isPlaceholder": false
+    },
+    {
+      "id": "partner-04",
+      "name": "Terbuka untuk Kemitraan",
+      "category": "Mitra Strategis",
+      "logoUrl": "",
+      "websiteUrl": "",
+      "isPlaceholder": false
+    },
+    {
+      "id": "partner-05",
+      "name": "Terbuka untuk Kemitraan",
+      "category": "Media Partner",
+      "logoUrl": "",
+      "websiteUrl": "",
+      "isPlaceholder": false
+    },
+    {
+      "id": "partner-06",
+      "name": "Terbuka untuk Kemitraan",
+      "category": "Komunitas Daerah",
+      "logoUrl": "",
+      "websiteUrl": "",
+      "isPlaceholder": false
+    }
+  ]
+}

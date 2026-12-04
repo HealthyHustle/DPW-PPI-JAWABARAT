@@ -1,0 +1,13 @@
+# Dependencies & build output
+node_modules/
+dist/
+tsconfig.tsbuildinfo
+
+# Raw original assets (processed web assets live in public/assets/)
+ASET/
+
+# Environment & OS files
+.env
+.env.*
+.DS_Store
+Thumbs.db

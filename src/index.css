@@ -1,0 +1,85 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #FFFCF7;
+    color: #242424;
+    overflow-x: clip;
+  }
+
+  body {
+    background-color: #FFFCF7;
+    color: #242424;
+    overflow-x: clip;
+  }
+
+  :focus-visible {
+    outline: 2px solid #FF8A00;
+    outline-offset: 3px;
+  }
+}
+
+/* Native <dialog> top-layer scroll containment */
+dialog:modal {
+  overscroll-behavior: contain;
+}
+
+dialog::backdrop {
+  overflow: hidden;
+  overscroll-behavior: contain;
+  background: rgba(36, 36, 36, 0.52);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+}
+
+/* 3D Flip Card Utilities */
+.perspective-1200 {
+  perspective: 1200px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.rotate-y-180 {
+  transform: rotateY(180deg);
+}
+
+/* Selective Soft Gradient Utilities */
+.bg-warm-gradient {
+  background: linear-gradient(135deg, #FFF4DF 0%, #FFE7A3 55%, #FFB52E 100%);
+}
+
+.bg-cta-gradient {
+  background: linear-gradient(135deg, #FFB52E 0%, #FF8A00 100%);
+}
+
+.bg-hero-wash {
+  background:
+    radial-gradient(ellipse 68% 55% at 72% 38%, rgba(255, 231, 163, 0.52) 0%, rgba(255, 244, 223, 0.25) 48%, transparent 78%),
+    radial-gradient(ellipse 52% 48% at 18% 22%, rgba(255, 244, 223, 0.72) 0%, transparent 72%),
+    #FFFCF7;
+}
+
+/* Reduced-Motion Safety */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
