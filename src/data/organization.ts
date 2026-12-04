@@ -38,7 +38,8 @@ export const ORGANIZATION_DATA: OrganizationConfig = {
     spreadsheetId: '1fuvf5vhbRNtPb-pJP1GpHL9eKtyby9nXnr75JqRnZE0',
     spreadsheetUrl:
       'https://docs.google.com/spreadsheets/d/1fuvf5vhbRNtPb-pJP1GpHL9eKtyby9nXnr75JqRnZE0/edit?usp=sharing',
-    webhookUrl: '',
+    webhookUrl:
+      'https://script.google.com/macros/s/AKfycbybzZKxazkZU3xC3mFUugQ1lxw3Ko1PYuRWNYbki-yaDr4DoF1nlLG2L5ib0KcAojCnZg/exec',
     fields: [
       'Edukasi & Literasi Parlemen',
       'Diskusi & Kajian Isu Publik',

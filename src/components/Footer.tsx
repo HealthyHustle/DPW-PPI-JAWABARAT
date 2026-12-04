@@ -41,7 +41,7 @@ export const Footer: React.FC = () => {
             <div className="md:col-span-5">
               <div className="flex items-center gap-3">
                 <img
-                  src="/assets/logo/logo-ppi-jabar.png"
+                  src="./assets/logo/logo-ppi-jabar.png"
                   alt="Logo Pemuda Parlemen Indonesia"
                   className="h-11 w-11 object-contain"
                   width={44}

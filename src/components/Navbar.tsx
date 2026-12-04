@@ -54,7 +54,7 @@ export const Navbar: React.FC = () => {
           aria-label="Beranda Pemuda Parlemen Indonesia DPW Jawa Barat"
         >
           <img
-            src="/assets/logo/logo-ppi-jabar.png"
+            src="./assets/logo/logo-ppi-jabar.png"
             alt="Logo Pemuda Parlemen Indonesia"
             className="h-10 w-10 object-contain sm:h-11 sm:w-11"
             width={44}

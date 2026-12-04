@@ -49,7 +49,7 @@ export const GedungSateArtwork: React.FC<GedungSateArtworkProps> = ({
 
       {/* Real Gedung Sate Photograph (Sky Keyed & Harmonized) */}
       <img
-        src="/assets/backgrounds/gedung-sate.png"
+        src="./assets/backgrounds/gedung-sate.png"
         alt=""
         className="relative z-10 h-auto w-full object-contain"
       />

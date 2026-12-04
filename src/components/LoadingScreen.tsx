@@ -74,7 +74,7 @@ export const LoadingScreen: React.FC<LoadingScreenProps> = ({ onFinished }) => {
           >
             <div className="relative flex h-24 w-24 items-center justify-center rounded-full border border-goldBorder bg-white p-3 shadow-editorial sm:h-28 sm:w-28">
               <img
-                src="/assets/logo/logo-ppi-jabar.png"
+                src="./assets/logo/logo-ppi-jabar.png"
                 alt="Logo Pemuda Parlemen Indonesia DPW Jawa Barat"
                 className="h-full w-full object-contain"
               />
